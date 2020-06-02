@@ -1,1 +1,0 @@
-This page is deprecated. [Click here](https://github.com/jacko-dev/rephys/wiki/Rephys---Home) to return to the new homepage.
